@@ -1,6 +1,6 @@
 from turtle import *
 
-left(90), pendown(), tracer(0), screensize(20000, 20000)
+left(90), pendown(), tracer(10), screensize(20000, 20000)
 k = 10
 
 # for _ in range(3):
@@ -70,14 +70,14 @@ k = 10
 #         dot(3)
 # done()
 
-for _ in range(2):
-    forward(17*k), left(90), forward(10*k), left(90)
-penup()
-backward(4*k),right(90), backward(3*k),left(90)
-pendown()
-for _ in range(2):
-    forward(40*k), right(90), forward(10*k), right(90)
-penup()
+# for _ in range(2):
+#     forward(17*k), left(90), forward(10*k), left(90)
+# penup()
+# backward(4*k),right(90), backward(3*k),left(90)
+# pendown()
+# for _ in range(2):
+#     forward(40*k), right(90), forward(10*k), right(90)
+# penup()
 
 for x in range(-70, 50):
     for y in range(-50, 50):
